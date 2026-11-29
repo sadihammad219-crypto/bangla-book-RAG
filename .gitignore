@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Generated files
+vectorstore/
+chroma_db/
+faiss_index/
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
