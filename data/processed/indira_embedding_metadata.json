@@ -1,0 +1,314 @@
+{
+  "model_name": "BAAI/bge-m3",
+  "total_chunks": 51,
+  "embedding_dimension": 1024,
+  "normalized": true,
+  "chunks": [
+    {
+      "vector_index": 0,
+      "chunk_id": "ch01_001",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 1,
+      "chunk_id": "ch01_002",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 2,
+      "chunk_id": "ch01_003",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 3,
+      "chunk_id": "ch01_004",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 4,
+      "chunk_id": "ch01_005",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 5,
+      "chunk_id": "ch01_006",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 6,
+      "chunk_id": "ch01_007",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 7,
+      "chunk_id": "ch01_008",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 8,
+      "chunk_id": "ch01_009",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 9,
+      "chunk_id": "ch01_010",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 10,
+      "chunk_id": "ch01_011",
+      "chapter": "প্রথম পরিচ্ছেদ",
+      "chapter_number": 1
+    },
+    {
+      "vector_index": 11,
+      "chunk_id": "ch02_001",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 12,
+      "chunk_id": "ch02_002",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 13,
+      "chunk_id": "ch02_003",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 14,
+      "chunk_id": "ch02_004",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 15,
+      "chunk_id": "ch02_005",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 16,
+      "chunk_id": "ch02_006",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 17,
+      "chunk_id": "ch02_007",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 18,
+      "chunk_id": "ch02_008",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 19,
+      "chunk_id": "ch02_009",
+      "chapter": "দ্বিতীয় পরিচ্ছেদ",
+      "chapter_number": 2
+    },
+    {
+      "vector_index": 20,
+      "chunk_id": "ch03_001",
+      "chapter": "তৃতীয় পরিচ্ছেদ",
+      "chapter_number": 3
+    },
+    {
+      "vector_index": 21,
+      "chunk_id": "ch03_002",
+      "chapter": "তৃতীয় পরিচ্ছেদ",
+      "chapter_number": 3
+    },
+    {
+      "vector_index": 22,
+      "chunk_id": "ch03_003",
+      "chapter": "তৃতীয় পরিচ্ছেদ",
+      "chapter_number": 3
+    },
+    {
+      "vector_index": 23,
+      "chunk_id": "ch03_004",
+      "chapter": "তৃতীয় পরিচ্ছেদ",
+      "chapter_number": 3
+    },
+    {
+      "vector_index": 24,
+      "chunk_id": "ch03_005",
+      "chapter": "তৃতীয় পরিচ্ছেদ",
+      "chapter_number": 3
+    },
+    {
+      "vector_index": 25,
+      "chunk_id": "ch04_001",
+      "chapter": "চতুর্থ পরিচ্ছেদ",
+      "chapter_number": 4
+    },
+    {
+      "vector_index": 26,
+      "chunk_id": "ch04_002",
+      "chapter": "চতুর্থ পরিচ্ছেদ",
+      "chapter_number": 4
+    },
+    {
+      "vector_index": 27,
+      "chunk_id": "ch04_003",
+      "chapter": "চতুর্থ পরিচ্ছেদ",
+      "chapter_number": 4
+    },
+    {
+      "vector_index": 28,
+      "chunk_id": "ch04_004",
+      "chapter": "চতুর্থ পরিচ্ছেদ",
+      "chapter_number": 4
+    },
+    {
+      "vector_index": 29,
+      "chunk_id": "ch04_005",
+      "chapter": "চতুর্থ পরিচ্ছেদ",
+      "chapter_number": 4
+    },
+    {
+      "vector_index": 30,
+      "chunk_id": "ch04_006",
+      "chapter": "চতুর্থ পরিচ্ছেদ",
+      "chapter_number": 4
+    },
+    {
+      "vector_index": 31,
+      "chunk_id": "ch05_001",
+      "chapter": "পঞ্চম পরিচ্ছেদ",
+      "chapter_number": 5
+    },
+    {
+      "vector_index": 32,
+      "chunk_id": "ch05_002",
+      "chapter": "পঞ্চম পরিচ্ছেদ",
+      "chapter_number": 5
+    },
+    {
+      "vector_index": 33,
+      "chunk_id": "ch05_003",
+      "chapter": "পঞ্চম পরিচ্ছেদ",
+      "chapter_number": 5
+    },
+    {
+      "vector_index": 34,
+      "chunk_id": "ch05_004",
+      "chapter": "পঞ্চম পরিচ্ছেদ",
+      "chapter_number": 5
+    },
+    {
+      "vector_index": 35,
+      "chunk_id": "ch06_001",
+      "chapter": "ষষ্ঠ পরিচ্ছেদ",
+      "chapter_number": 6
+    },
+    {
+      "vector_index": 36,
+      "chunk_id": "ch06_002",
+      "chapter": "ষষ্ঠ পরিচ্ছেদ",
+      "chapter_number": 6
+    },
+    {
+      "vector_index": 37,
+      "chunk_id": "ch06_003",
+      "chapter": "ষষ্ঠ পরিচ্ছেদ",
+      "chapter_number": 6
+    },
+    {
+      "vector_index": 38,
+      "chunk_id": "ch07_001",
+      "chapter": "সপ্তম পরিচ্ছেদ",
+      "chapter_number": 7
+    },
+    {
+      "vector_index": 39,
+      "chunk_id": "ch07_002",
+      "chapter": "সপ্তম পরিচ্ছেদ",
+      "chapter_number": 7
+    },
+    {
+      "vector_index": 40,
+      "chunk_id": "ch07_003",
+      "chapter": "সপ্তম পরিচ্ছেদ",
+      "chapter_number": 7
+    },
+    {
+      "vector_index": 41,
+      "chunk_id": "ch07_004",
+      "chapter": "সপ্তম পরিচ্ছেদ",
+      "chapter_number": 7
+    },
+    {
+      "vector_index": 42,
+      "chunk_id": "ch07_005",
+      "chapter": "সপ্তম পরিচ্ছেদ",
+      "chapter_number": 7
+    },
+    {
+      "vector_index": 43,
+      "chunk_id": "ch07_006",
+      "chapter": "সপ্তম পরিচ্ছেদ",
+      "chapter_number": 7
+    },
+    {
+      "vector_index": 44,
+      "chunk_id": "ch08_001",
+      "chapter": "অষ্টম পরিচ্ছেদ",
+      "chapter_number": 8
+    },
+    {
+      "vector_index": 45,
+      "chunk_id": "ch08_002",
+      "chapter": "অষ্টম পরিচ্ছেদ",
+      "chapter_number": 8
+    },
+    {
+      "vector_index": 46,
+      "chunk_id": "ch08_003",
+      "chapter": "অষ্টম পরিচ্ছেদ",
+      "chapter_number": 8
+    },
+    {
+      "vector_index": 47,
+      "chunk_id": "ch08_004",
+      "chapter": "অষ্টম পরিচ্ছেদ",
+      "chapter_number": 8
+    },
+    {
+      "vector_index": 48,
+      "chunk_id": "ch08_005",
+      "chapter": "অষ্টম পরিচ্ছেদ",
+      "chapter_number": 8
+    },
+    {
+      "vector_index": 49,
+      "chunk_id": "ch08_006",
+      "chapter": "অষ্টম পরিচ্ছেদ",
+      "chapter_number": 8
+    },
+    {
+      "vector_index": 50,
+      "chunk_id": "ch08_007",
+      "chapter": "অষ্টম পরিচ্ছেদ",
+      "chapter_number": 8
+    }
+  ]
+}
