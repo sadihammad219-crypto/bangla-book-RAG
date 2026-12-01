@@ -3,3 +3,9 @@ beautifulsoup4>=4.12.0
 langchain-text-splitters
 sentence-transformers
 numpy
+faiss-cpu
+langchain-community
+langchain-core
+langchain-groq
+python-dotenv
+streamlit
