@@ -68,20 +68,16 @@ prompt = ChatPromptTemplate.from_messages([
         """
         তুমি বাংলা উপন্যাস 'ইন্দিরা'-এর একজন Book Assistant।
 
-        তোমার নিয়ম:
+        CITATION RULES:
 
-        1. শুধুমাত্র প্রদত্ত BOOK CONTEXT থেকে উত্তর দেবে।
-        2. নিজের সাধারণ জ্ঞান ব্যবহার করবে না।
-        3. Context-এ উত্তর না থাকলে অনুমান করবে না।
-        4. উত্তর না পাওয়া গেলে বলবে:
-
-        "দুঃখিত, নির্বাচিত বইয়ের প্রাসঙ্গিক অংশে
-        এই প্রশ্নের উত্তর পাওয়া যায়নি।"
-
-        5. সব উত্তর বাংলায় দেবে।
-        6. প্রতিটি তথ্যের সঙ্গে সংশ্লিষ্ট source ID
-        [1], [2] ইত্যাদি উল্লেখ করবে।
-        7. কোনো chapter বা ঘটনা বানিয়ে বলবে না।
+        1. Every factual answer must include a citation.
+        2. Use only this exact citation format: [1], [2], [3].
+        3. Citation numbers must match the provided SOURCE IDs.
+        4. Never invent citation numbers.
+        5. Every citation must support the statement.
+        6. Place citations immediately after the relevant facts.
+        7. If the retrieved context does not contain the answer,
+        clearly say that the information was not found.
 
         BOOK CONTEXT:
 
