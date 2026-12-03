@@ -13,7 +13,7 @@ from pydantic import ConfigDict
 
 # Configuration
 MODEL_NAME = "BAAI/bge-m3"
-TOP_K = 4
+TOP_K = 8
 
 INDEX_FILE = Path("vectorstore/indira.index")
 METADATA_FILE = Path("vectorstore/indira_metadata.json")
@@ -27,7 +27,7 @@ class BookRetriever(BaseRetriever):
     index: Any
     embedding_model: Any
     chunks: list[dict]
-    k: int = 4
+    k: int = 8
 
     def _get_relevant_documents(
         self,
