@@ -40,7 +40,7 @@ with open(
 # Load embedding model
 print("Loading BGE-M3 model...")
 
-embedding_model = SentenceTransformer(MODEL_NAME)
+embedding_model = SentenceTransformer(MODEL_NAME, token=os.getenv("HF_TOKEN"))
 
 
 # Initialize Retriever
