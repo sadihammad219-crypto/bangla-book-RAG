@@ -262,7 +262,7 @@ The detailed output is saved to `evaluation/chunking_comparison.json`.
 
 ## Demo Video
 
-**Demo video:** 
+**Demo video:** to be uploaded
 
 Suggested demo flow:
 
