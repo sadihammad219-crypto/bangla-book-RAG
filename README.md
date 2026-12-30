@@ -7,6 +7,22 @@ A Retrieval-Augmented Generation (RAG) chatbot that answers questions about the 
 > **Source:** [Bengali Wikisource — ইন্দিরা](https://bn.wikisource.org/wiki/ইন্দিরা_(বঙ্কিমচন্দ্র_চট্টোপাধ্যায়,_১৮৭৩))  
 > **Corpus:** 8 chapter subpages, 36,058 extracted characters
 
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-1D4ED8?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+## Project at a glance
+
+| Recorded evaluation | Result |
+| :--- | :--- |
+| Corpus | **8 Bengali chapters · 51 baseline chunks** |
+| Chapter retrieval | **8/8** answerable questions hit an expected chapter |
+| Chapter citation | **8/8** answerable questions matched an expected chapter |
+| Out-of-book refusal | **2/2** questions refused |
+
+**Explore:** [Architecture](docs/architecture.md) · [Evaluation artifacts](evaluation/) · [Workflow documentation](docs/project-workflow.md) · [Streamlit app](app.py)
+
+These are results on the fixed 10-question evaluation set. They measure chapter-level retrieval, citation and refusal behavior, not universal answer accuracy or sentence-level factual correctness.
+
 ## Features
 
 - Crawls the book's chapter subpages from Bengali Wikisource, rather than collecting only the main page.
@@ -133,8 +149,6 @@ git clone https://github.com/sadihammad219-crypto/bangla-book-RAG.git
 cd bangla-book-RAG
 ```
 
-Replace `https://github.com/sadihammad219-crypto/bangla-book-RAG.git` with the HTTPS or SSH URL of your GitHub repository.
-
 ### 2. Create and activate a virtual environment
 
 **Linux / WSL:**
@@ -260,11 +274,9 @@ The detailed output is saved to `evaluation/chunking_comparison.json`.
 - The application is an educational RAG project, not a guarantee of authoritative interpretation of the book.
 - The book text is collected from Bengali Wikisource. Refer to the source page for source and reuse information.
 
-## Demo Video
+## Local demo walkthrough
 
-**Demo video:** to be uploaded
-
-Suggested demo flow:
+A public demo video is not currently included. Follow this walkthrough to review the application:
 
 1. Show the project and the Bengali Wikisource book source.
 2. Briefly explain crawling, chunking, embeddings and FAISS.
@@ -276,3 +288,8 @@ Suggested demo flow:
 
 **Project:** Bangla Book Knowledge Base Chatbot with Vector DB  
 **Book:** ইন্দিরা — বঙ্কিমচন্দ্র চট্টোপাধ্যায়
+
+
+---
+
+**Hammad Sadi** · [GitHub portfolio](https://github.com/sadihammad219-crypto) · [LinkedIn](https://www.linkedin.com/in/hammad-sadi-7a44993ba/)
